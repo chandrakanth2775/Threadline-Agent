@@ -74,3 +74,14 @@ Conversational in-app checkout (LLM loop + explicit user confirmation).
 Campaign orchestrator (aggregate accepted offers into merchant-facing reports).
 
 Swap catalog.json for a live Razorpay merchant catalog feed — no code changes needed.
+
+## Reviewer walkthrough
+
+The repository includes the project in `Threadline Agent.zip`. Extract the archive, then follow the Run Demo instructions from the extracted project directory.
+
+1. Follow how the catalog identifies related products and checks stock.
+2. Inspect the reason for each offer and the limits on add-ons and order value.
+3. Check that checkout waits for confirmation and that the mock client handles a timeout and retry.
+4. Review the JSONL audit trail for proposals, rejections and checkout outcomes.
+
+The default demo uses sample data and a mock payment client. Razorpay test credentials are optional.
